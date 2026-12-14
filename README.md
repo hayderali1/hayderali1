@@ -1,34 +1,22 @@
-Hayder Almamoori
+# Hayder Almamoori
 
-👋  Hello everyone!  Welcome to my front-end developer portfolio repository. I'm Hayder Almamoori, a passionate front-end web developer with a creative flair and a dedication for producing high-quality, user-centered designs.I love transforming ideas into interactive and visually appealing websites that engage and captivate user's attention.
+PhD candidate in Electrical and Electronics Engineering at Ege University, working on trustworthy autonomous systems: safe control and AI for robots and drones. I also build web front ends.
 
+## About me
 
-## About Me:
+- Working on safety for LLM-guided robots and drones, using control barrier functions
+- Researching the security of LLM agents and wireless sensing for UAVs
+- Building embedded hardware for autonomous systems: STM32, PX4 and Pixhawk
+- Open to research collaboration: hayder.almamoori.eng@gmail.com
 
+## Skills
 
-- 🔭 I’m constantly working on enhancing my skills in front-end development and software in general.
-- 🌱 I’m continuously learning and exploring new front-end technologies to stay up-to-date with the latest trends.
-- 💬 Feel free to reach out to me via e-mail: haideralmamori94@gmail.com I'm always open to discussions and collaboration opportunities!!
+- **Trustworthy autonomy:** safety filters, control barrier functions, agent security, runtime monitoring
+- **Control and AI:** Python, PyTorch, MATLAB/Simulink, optimization (CVXPY, OSQP)
+- **Robotics and embedded:** ROS, PX4, MAVLink, STM32, ESP32, Arduino, IoT systems, PCB design, C, C++
+- **Web:** HTML5, CSS3, Tailwind, JavaScript, React, Next.js, Node.js, responsive design
+- **Tools:** Git and GitHub, LaTeX, Linux
 
-## Skills:
+## Links
 
-- HTML5, CSS3, Tailwind , JavaScript , C , C++.
-- Responsive Web Design.
-- Front-End Frameworks: React, Next.js, Node.js.
-- Version Control: Git and GitHub.
-- IOT systems , Arduino and stm MicroControllers.
-  
-## languages:
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
-  <img src="https://icongr.am/devicon/c-original.svg" height="40" width="52" alt="C logo"  />
-  <img src="https://icongr.am/devicon/nodejs-original-wordmark.svg" height="40" width="52" alt="node.js logo"  />
-  <img src="https://icongr.am/devicon/jquery-original-wordmark.svg" height="40" width="52" alt="C logo"  />
-
-</div>
-
- Portfolio:https://hayder-almamoori.netlify.app/
+[ORCID](https://orcid.org/0000-0002-2464-4666) · [Portfolio](https://hayder-almamoori.netlify.app/)
